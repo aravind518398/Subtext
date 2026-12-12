@@ -1,0 +1,6 @@
+{
+  "name": "Subtext — Imposter Word Game",
+  "description": "A real-time multiplayer and pass-and-play social deduction word game where everyone gets a word, except the imposter gets a closely related decoy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
